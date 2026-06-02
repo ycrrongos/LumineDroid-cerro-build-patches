@@ -1,0 +1,30 @@
+# Stealth SELinux labels — keep Lineage/Infinity artifacts off untrusted_app (see untrusted_app.te).
+
+# Policy blobs
+/(system_ext|system/system_ext)/etc/selinux/system_ext_sepolicy\.cil u:object_r:sepolicy_file:s0
+
+# Lineage platform framework
+/system/framework/org\.lineageos\.platform-res\.apk u:object_r:lineage_platform_framework_file:s0
+/system/framework/org\.lineageos\.platform\.jar u:object_r:lineage_platform_framework_file:s0
+/system/framework/oat/arm/org\.lineageos\.platform\.(vdex|odex) u:object_r:lineage_platform_framework_file:s0
+/system/framework/oat/arm64/org\.lineageos\.platform\.(vdex|odex) u:object_r:lineage_platform_framework_file:s0
+
+# Product permission XML (org.lineageos.android is stealth stub but still labeled)
+/(product|system/product)/etc/permissions/org\.lineageos\.[^/]+\.xml u:object_r:lineage_permission_file:s0
+
+# Product sysconfig
+/(product|system/product)/etc/sysconfig/lineage[^/]*\.xml u:object_r:lineage_permission_file:s0
+/(product|system/product)/etc/sysconfig/[^/]*org\.lineageos[^/]*\.xml u:object_r:lineage_permission_file:s0
+/(product|system/product)/etc/sysconfig/[^/]*infinity[^/]*\.xml u:object_r:lineage_permission_file:s0
+
+# system_ext Lineage / Infinity priv-apps and permissions
+/(system_ext|system/system_ext)/etc/permissions/Lineage[^/]*\.xml u:object_r:lineage_permission_file:s0
+/(system_ext|system/system_ext)/etc/permissions/privapp_whitelist_com\.infinity\.[^/]*\.xml u:object_r:lineage_permission_file:s0
+/(system_ext|system/system_ext)/priv-app/LineageSettingsProvider(/.*)? u:object_r:lineage_privapp_pkg_file:s0
+/(system_ext|system/system_ext)/priv-app/LineageSetupWizard(/.*)? u:object_r:lineage_privapp_pkg_file:s0
+/(system_ext|system/system_ext)/priv-app/InfinitySuite(/.*)? u:object_r:lineage_privapp_pkg_file:s0
+/(system_ext|system/system_ext)/etc/default-permissions/default-permissions_org\.lineageos\.[^/]*\.xml u:object_r:lineage_permission_file:s0
+/(system_ext|system/system_ext)/etc/init/init\.lineage[^/]*\.rc u:object_r:lineage_permission_file:s0
+
+# Product infinity config (hide_applist / PM exempt defaults — not on vendor to avoid vendor_file_type conflict)
+/(product|system/product)/etc/infinity(/.*)? u:object_r:lineage_infinity_config_file:s0

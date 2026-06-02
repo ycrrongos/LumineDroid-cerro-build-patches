@@ -1,0 +1,4 @@
+# sysfs_fan 在 packages/apps/NubiaParts/sepolicy/public/file.te 声明（避免与 NubiaParts 重复）。
+
+# Trigger buttons
+type proc_touchkey, fs_type, proc_type;

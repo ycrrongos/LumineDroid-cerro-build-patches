@@ -1,0 +1,4 @@
+set_prop(vendor_thermal-engine, vendor_thermal_prop)
+
+# Relayed from persist.sys.alpha.power_profile by init; vendor cannot read system_prop.
+get_prop(vendor_thermal-engine, vendor_alpha_power_prop)

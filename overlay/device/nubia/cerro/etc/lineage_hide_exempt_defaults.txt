@@ -1,0 +1,15 @@
+# Default exempt apps for RiskAppHideUtils (third-party tools that need to see ROM packages).
+# Copied to /product/etc/lumine/ — used when Settings.Secure.lineage_hide_exempt_applist is empty.
+
+com.tsng.hidemyapplist
+bin.mt.plus
+bin.mt.plus.canary
+com.omarea.vtools
+io.github.huskydg.memorydetector
+com.draco.ladb
+moe.shizuku.privileged.api
+com.reveny.nativecheck
+com.topjohnwu.magisk
+com.solohsu.android.edxp.manager
+org.lsposed.manager
+org.luminedroid.settings

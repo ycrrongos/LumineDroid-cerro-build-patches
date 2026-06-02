@@ -1,0 +1,9 @@
+# Stealth: system_server must still parse permissions and load platform.jar.
+
+allow system_server lineage_permission_file:file r_file_perms;
+allow system_server lineage_platform_framework_file:file r_file_perms;
+allow system_server lineage_privapp_pkg_file:dir r_dir_perms;
+allow system_server lineage_privapp_pkg_file:file r_file_perms;
+allow system_server lineage_privapp_pkg_file:lnk_file r_file_perms;
+allow system_server lineage_infinity_config_file:dir r_dir_perms;
+allow system_server lineage_infinity_config_file:file r_file_perms;

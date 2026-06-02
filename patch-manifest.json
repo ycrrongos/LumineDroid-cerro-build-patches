@@ -1,0 +1,533 @@
+{
+  "generated_from": "/home/rong/LumineDroid_cerro",
+  "include": [
+    {
+      "path": "build/soong/java/aar.go",
+      "sha256": "f60459e61daf115fe0fd21447cc07d68ca839b35608d1b49f8fa1a389551adea",
+      "size": 67702
+    },
+    {
+      "path": "build/soong/java/android_manifest.go",
+      "sha256": "1beb68fd35f9d6d7a3f4449f93389942bca5aab64e38bf6e12d72e1040d82693",
+      "size": 8507
+    },
+    {
+      "path": "build/soong/java/androidmk.go",
+      "sha256": "d01930fda8c9389d395d39c2794c75839d4953d0a439f61114d9f70c24dd6ee4",
+      "size": 24928
+    },
+    {
+      "path": "build/soong/java/app.go",
+      "sha256": "e089d97a4a8030380bf7d626ea05fb97fac967e0c7cacd3a002b00d4ff6a021c",
+      "size": 92378
+    },
+    {
+      "path": "build/soong/java/java.go",
+      "sha256": "c87d46743c32e4f9381dd7d828ff8e4f7c88387c382a8a5f3a927a01962b8e0b",
+      "size": 154739
+    },
+    {
+      "path": "build/soong/java/sdk.go",
+      "sha256": "ad183ed0b27f0bdac9a3eb54ea71ebf920ce077628e1e2b5424871825b09b499",
+      "size": 13779
+    },
+    {
+      "path": "device/nubia/cerro/Android.bp",
+      "sha256": "79d8fb0e4cadd7cd163518aca8989a19f315755d46b1c785601520731ab32ea8",
+      "size": 409
+    },
+    {
+      "path": "device/nubia/cerro/AndroidProducts.mk",
+      "sha256": "81abc850b0f31ac9e06a56606f2adf74f1b4c7b61db717665451a10e72b85623",
+      "size": 120
+    },
+    {
+      "path": "device/nubia/cerro/BoardConfig.mk",
+      "sha256": "c26ce782e1ba822da4001164d854c8bca77cc3f8f20bfc8ec86c1151775fc0bd",
+      "size": 758
+    },
+    {
+      "path": "device/nubia/cerro/configs/alpha-thermal-engine",
+      "sha256": "c01c7a51649e4f4ab513045102626c605e8dfc39c959575dfd3a86813b248f71",
+      "size": 572
+    },
+    {
+      "path": "device/nubia/cerro/configs/powerhint-daily.xml",
+      "sha256": "a6c6d5660c873531c69c805288abd8a0f0daad8add610ce4be5457058a4b276c",
+      "size": 29506
+    },
+    {
+      "path": "device/nubia/cerro/configs/thermal-engine-daily.conf",
+      "sha256": "a03b931063faa5f8bd231a773e443193bf5a201d4c8525bb6f1543f290b9e0fc",
+      "size": 4567
+    },
+    {
+      "path": "device/nubia/cerro/device.mk",
+      "sha256": "b4377dd2d6415e51de5c435eac26f45e7a120e6f2cbaf6fc97329d3a5f6ada2c",
+      "size": 2367
+    },
+    {
+      "path": "device/nubia/cerro/etc/lineage_hide_exempt_defaults.txt",
+      "sha256": "8ad492b803e9420733f931328ff7ecc45f3fc19be10458cfbfb77b2677d6003f",
+      "size": 465
+    },
+    {
+      "path": "device/nubia/cerro/etc/sysconfig/preinstalled-packages-com.agc.gcam87.xml",
+      "sha256": "bbe90905ae0acb2da635b48a9a55496f327ed8d96c51059c69fe3e7a5661087a",
+      "size": 396
+    },
+    {
+      "path": "device/nubia/cerro/init/init.alpha-power.rc",
+      "sha256": "ed9859a37a662868e4be0aa0123e0a32a32397fd6f972a9c75b93f4373fa44fe",
+      "size": 316
+    },
+    {
+      "path": "device/nubia/cerro/sepolicy-lineage-hide/private/file.te",
+      "sha256": "d228ebabdb6c27f0e980c5c24a4c6882861c838fc457423a2b538496340b5ff7",
+      "size": 332
+    },
+    {
+      "path": "device/nubia/cerro/sepolicy-lineage-hide/private/file_contexts",
+      "sha256": "73a95e91fdb765ad2e1199e3d7c1f62895b914f93c423a93675ba8dbcc5e8ae2",
+      "size": 2233
+    },
+    {
+      "path": "device/nubia/cerro/sepolicy-lineage-hide/private/lineage_platform_framework.te",
+      "sha256": "dd74a31a9149200e6d181318f7463d3a1de2fb5e7b6db7c12da5a00d8e828f35",
+      "size": 328
+    },
+    {
+      "path": "device/nubia/cerro/sepolicy-lineage-hide/private/lineage_privapp_pkg.te",
+      "sha256": "7414c59297ad3c14398885094388bec0deb426607587714ecd942f9fa1435e35",
+      "size": 458
+    },
+    {
+      "path": "device/nubia/cerro/sepolicy-lineage-hide/private/lineage_visibility_access.te",
+      "sha256": "7b753de9f4054cfd619007ce6c6559524e39e8a29917ba6c3540b543bf2363a1",
+      "size": 180
+    },
+    {
+      "path": "device/nubia/cerro/sepolicy-lineage-hide/private/system_server.te",
+      "sha256": "e1736f61d8549699dde797f09224e7d2db66318fd715deaf1b69f6a9a32a61c0",
+      "size": 540
+    },
+    {
+      "path": "device/nubia/cerro/sepolicy-lineage-hide/private/untrusted_app.te",
+      "sha256": "35c5b8ab39acbd39ccfaf68222471483648cde2b7ac584d834e1e29bcb56dea2",
+      "size": 1875
+    },
+    {
+      "path": "device/nubia/cerro/sepolicy-lineage-hide/vendor/file_contexts",
+      "sha256": "17bb0c4d3273603ec4ff1b6cda091666cc68bfc1081fb0bc78529b7e2c53c0de",
+      "size": 238
+    },
+    {
+      "path": "device/nubia/cerro/vendor.prop",
+      "sha256": "d40fd105502f8628be66fc8b25823fa6f8e7aa29a17df8b02961d296eb162914",
+      "size": 410
+    },
+    {
+      "path": "device/nubia/sm8650-common/BoardConfigCommon.mk",
+      "sha256": "9bd5f3fbd3b1b4be8092db190fd3be8f22f88819da18a91fa7ff636e3bc8bc7c",
+      "size": 8535
+    },
+    {
+      "path": "device/nubia/sm8650-common/common.mk",
+      "sha256": "4d1684e253ca282da0536f0d430856c8c08566e21abd133f7f2d4ef3b00d94be",
+      "size": 17266
+    },
+    {
+      "path": "device/nubia/sm8650-common/sepolicy/private/file.te",
+      "sha256": "8e3c377c279c7a9e5e1095866a2b30fd03cf8247d70249f9d9b51ee53d4d5f02",
+      "size": 167
+    },
+    {
+      "path": "device/nubia/sm8650-common/sepolicy/vendor/property.te",
+      "sha256": "d21e0bba37a5fc382396613a55c02957869b3ffce30b2acefd2a1e5bd9659228",
+      "size": 217
+    },
+    {
+      "path": "device/nubia/sm8650-common/sepolicy/vendor/property_contexts",
+      "sha256": "e72405a3424a487229878b0406a01199d0720dfe59817bb33085d94990cc8465",
+      "size": 321
+    },
+    {
+      "path": "device/nubia/sm8650-common/sepolicy/vendor/system_app.te",
+      "sha256": "de26a76af5dd6a88cd76850d7749275d999a660c2ea433d99cd9d55609efb18d",
+      "size": 346
+    },
+    {
+      "path": "device/nubia/sm8650-common/sepolicy/vendor/thermal-engine.te",
+      "sha256": "1497ef64e8b2eded406b89922c27abf08470b748e3c7472b3d2a1b121f552043",
+      "size": 199
+    },
+    {
+      "path": "device/nubia/sm8650-common/vendor.prop",
+      "sha256": "0a3230985500907be176a72f0f6db7334fe6e3eda1460a82eed7a1dd6154de4b",
+      "size": 9847
+    },
+    {
+      "path": "frameworks/base/core/java/android/provider/Settings.java",
+      "sha256": "18ad522da69b0bbb5c0bc4741ebef9fbc46a9daccb3e729337e6930d4dfac751",
+      "size": 901939
+    },
+    {
+      "path": "frameworks/base/core/java/android/widget/AbsSeekBar.java",
+      "sha256": "2973c0a932b3be4296ec31fa590bae3a9442614e4836a630cb72848e6fa88f58",
+      "size": 39650
+    },
+    {
+      "path": "frameworks/base/core/java/com/android/internal/util/luminedroid/HideAppListUtils.java",
+      "sha256": "df54d8459193492d3e9e0e3db2c07c8860af7d277331ee9105fc429a005cc1ab",
+      "size": 3167
+    },
+    {
+      "path": "frameworks/base/core/java/com/android/internal/util/luminedroid/LineageHideExemptUtils.java",
+      "sha256": "a703bda37a19c84a3e0b1b5b9df1fe415703d08d6701071d823dd97ea572fa3a",
+      "size": 4515
+    },
+    {
+      "path": "frameworks/base/core/java/com/android/internal/util/luminedroid/RiskAppHideUtils.java",
+      "sha256": "af6c46f802de6a994ddc2f2a580b76c8683a31cdb9e216e46901700f15c5a473",
+      "size": 3903
+    },
+    {
+      "path": "frameworks/base/core/java/com/android/internal/widget/LockPatternUtils.java",
+      "sha256": "441fb58233bea0e1850341e1ef5e828004c9b39a64deb399f95f70995db76687",
+      "size": 81327
+    },
+    {
+      "path": "frameworks/base/core/res/res/values/config.xml",
+      "sha256": "7bc68653f4c58ed1247d8af75ec9de50f2b5fb9228c0612c9ba346a4f6b25ec9",
+      "size": 434364
+    },
+    {
+      "path": "frameworks/base/core/res/res/values/symbols.xml",
+      "sha256": "832c6bc9a703622f0a7a3920cb57dbc6e8099a6ff396c86da85ce4f2c0608487",
+      "size": 392856
+    },
+    {
+      "path": "frameworks/base/packages/SystemUI/res/values/dimens.xml",
+      "sha256": "284d2ea6dd3e62b7dd5bf4708ddb672e0b803ea14a96c284ffd29388f3458ef2",
+      "size": 127636
+    },
+    {
+      "path": "frameworks/base/services/core/java/com/android/server/pm/ComputerEngine.java",
+      "sha256": "7dcbdaeb6c65c1672c9af601d6547e5a36a657aa382959ff7bc738be1393e862",
+      "size": 277971
+    },
+    {
+      "path": "frameworks/base/services/core/java/com/android/server/pm/PackageManagerService.java",
+      "sha256": "0c2327cc2eb9b0ed39913addbc954dd3bb747f41c051b465db69400102c1c540",
+      "size": 387683
+    },
+    {
+      "path": "hardware/interfaces/camera/device/3.2/default/Android.bp",
+      "sha256": "5adb7b729470c2f26444c7232bcc08309d02a802eaaa95e6abc4c04fb27d3093",
+      "size": 1309
+    },
+    {
+      "path": "hardware/interfaces/camera/device/3.3/default/Android.bp",
+      "sha256": "8b46641093597f288d54aece5d3fce4429c63dc97fe51cac2ba71fa930e7e659",
+      "size": 1372
+    },
+    {
+      "path": "lineage-sdk/sdk/src/java/lineageos/providers/LineageSettings.java",
+      "sha256": "20d4bc4793dbd5bdf833c3d620d0441fa32c4adc754c07bb1ef4bebb37835ef0",
+      "size": 145168
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/java/io/chaldeaprjkt/gamespace/data/AppSettings.kt",
+      "sha256": "0ed789fd5733728a392e6bddb7dd8df7f38e660abfc2b12be96201736c965d92",
+      "size": 4771
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/java/io/chaldeaprjkt/gamespace/data/GameSession.kt",
+      "sha256": "00236c073ac4a2785db420de6d506b3d1f426d4601ee6488e9af5615e0822815",
+      "size": 5390
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/java/io/chaldeaprjkt/gamespace/data/SessionHardwareFreq.kt",
+      "sha256": "34fab5bd841b46a77d0db8b5af50c07db701a85842d90893fbd0c2f9391be024",
+      "size": 6479
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/java/io/chaldeaprjkt/gamespace/data/SessionState.kt",
+      "sha256": "d6aaa7d8c9bc1ad332cf9713124cfd6eda8a4c113dcee3a6054187509485c074",
+      "size": 1224
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/java/io/chaldeaprjkt/gamespace/data/SystemSettings.kt",
+      "sha256": "aa120b97d09ecf4bbebec02eb917d1b6d6b14f5a195431f7bb855d193a26f0f8",
+      "size": 5374
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/java/io/chaldeaprjkt/gamespace/gamebar/SessionService.kt",
+      "sha256": "5b620d91954557f4fab7c9cdaba171efdf408804cc299e943a207f7f708f3157",
+      "size": 10784
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/java/io/chaldeaprjkt/gamespace/settings/SettingsFragment.kt",
+      "sha256": "8fcc2dc22812f55bbcd82c83b3da137fb51e0184e670621c84128a7e6538d0f1",
+      "size": 6200
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/java/io/chaldeaprjkt/gamespace/utils/AlphaPowerProfile.kt",
+      "sha256": "c13f6a09e8ae28a6d07f9c3b9a4d16931d23e2b864346e521818c1489f527560",
+      "size": 675
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/java/io/chaldeaprjkt/gamespace/widget/PanelView.kt",
+      "sha256": "6617fe6b253333eef77043e2095ac2a0e1b027ecfddd8e6e8e2fffbddb9ce2f4",
+      "size": 2719
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/res/drawable/ic_super_lightning.xml",
+      "sha256": "4809718a965abfb6a64d82f17d999b25a24fa5ea1910fb2db8303bee8c72fe58",
+      "size": 413
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/res/layout/dialog_super_mode_settings.xml",
+      "sha256": "4e28057fe01daaf82c77125cf86610e906b708fab1ec8bac1ecee42be2796f6d",
+      "size": 2558
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/res/layout/panel_super_mode_section.xml",
+      "sha256": "babe7ef3eda4104905623bd6ffde30229a23c7db17173bf2485ccb717ddc369d",
+      "size": 1983
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/res/layout/panel_view.xml",
+      "sha256": "1c70395f251f11f2429526b4bfb67435cd36c6849ee2b0f295228855878bb346",
+      "size": 4985
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/res/values-zh-rCN/strings.xml",
+      "sha256": "c018bc139b1a694a6d314e45b979d28c5c19da401cbddd990eb406247d422897",
+      "size": 9959
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/res/values/strings.xml",
+      "sha256": "e0ccdde923d227184bfe4a6d50214b2153229d5cf2f233c731d717379125c973",
+      "size": 7163
+    },
+    {
+      "path": "packages/apps/GameSpace/app/src/main/res/xml/root_preferences.xml",
+      "sha256": "681f50d0e503bb7360703a2f4ee7bbcaaa1878e0e3eea02be1e537396029724a",
+      "size": 5214
+    },
+    {
+      "path": "packages/apps/LineageParts/src/org/lineageos/lineageparts/input/ButtonSettings.java",
+      "sha256": "262eb8049b8f13cc2a593ec63fa638f604d231ca75614c2e0086ec0fbc7bacc8",
+      "size": 44748
+    },
+    {
+      "path": "packages/apps/LineageParts/src/org/lineageos/lineageparts/profiles/SetupActionsFragment.java",
+      "sha256": "1414af8ec94d9a8dd8654730d5b875e30faea14172167a41ba4b3c9477e6aa00",
+      "size": 38047
+    },
+    {
+      "path": "packages/apps/LumineSettings/res/raw/luminedroid.json",
+      "sha256": "a08d57d3173cf254dd844122c46bcf97c1b9e024ff82a5e2466c3879752197ef",
+      "size": 1280
+    },
+    {
+      "path": "packages/apps/LumineSettings/res/values-zh-rCN/lumine_strings.xml",
+      "sha256": "83568ad6fe47ef8be0d5904c393f74d96910288d7d53c01e0c3603645e37a124",
+      "size": 30329
+    },
+    {
+      "path": "packages/apps/LumineSettings/res/values/lumine_arrays.xml",
+      "sha256": "bda94ed21a148ac1b36dad5f9ff2633fdc328ff041c5a8a431c060b83f843433",
+      "size": 12083
+    },
+    {
+      "path": "packages/apps/LumineSettings/res/values/lumine_strings.xml",
+      "sha256": "8bbb40d20d987cfba4ced52a9fccf86509080cf09ac97edd19f7b31e01ddc644",
+      "size": 33727
+    },
+    {
+      "path": "packages/apps/LumineSettings/res/xml/extensions_misc.xml",
+      "sha256": "b83f0c6925541ed5b6a1dd1d02c8008e31276b8f0df42314057e08caeed862cd",
+      "size": 4562
+    },
+    {
+      "path": "packages/apps/LumineSettings/src/org/luminedroid/extensions/misc/LineageHideExemptSettings.kt",
+      "sha256": "ae1c7ff6800e981d1593d58c0d0c35e718e202810354ed72c915c8a2574d0b65",
+      "size": 10979
+    },
+    {
+      "path": "vendor/lumine/config/common.mk",
+      "sha256": "1cc3fa3b40341c64649bfa6f9f717bd9009f1a9b4bc06fb3a803731fde1e8f4a",
+      "size": 8338
+    },
+    {
+      "path": "vendor/lumine/config/lineage_sdk_common.mk",
+      "sha256": "b557b25f2b8a62aa833a8c6634069b7cc4d27395a9aac05b377295dd3957986b",
+      "size": 1591
+    },
+    {
+      "path": "vendor/lumine/config/permissions/org.lineageos.android.xml",
+      "sha256": "70f96722eda6c1c1a93360dd4896e47ddd933657a6f338ca6b83695d84c341e2",
+      "size": 789
+    },
+    {
+      "path": "vendor/lumine/config/permissions/org.lineageos.globalactions.xml",
+      "sha256": "c6d2b0cc6e161d3c953c25a6f1297302ebb7df089859e4de1dd026ea4cd736ef",
+      "size": 1012
+    },
+    {
+      "path": "vendor/lumine/config/permissions/org.lineageos.hardware.xml",
+      "sha256": "1913d91dab1218981b47652cf77e84ac3e6933227425d492100f1a9f66441d4f",
+      "size": 114
+    },
+    {
+      "path": "vendor/lumine/config/permissions/org.lineageos.health.xml",
+      "sha256": "66d63bc3b3879f678e4bf3052d0ddbf7d4c8fbde9598b358c7d00546474e92e8",
+      "size": 1000
+    },
+    {
+      "path": "vendor/lumine/config/permissions/org.lineageos.livedisplay.xml",
+      "sha256": "c97822d7b1ec77ac77c97783a460c39831603130a50fa552b07c1654104c1470",
+      "size": 1010
+    },
+    {
+      "path": "vendor/lumine/config/permissions/org.lineageos.profiles.xml",
+      "sha256": "d0e330775ae758ec6696531eeba0e2965d31ba6ea536289992f9943ea85d55a5",
+      "size": 1006
+    },
+    {
+      "path": "vendor/lumine/config/permissions/org.lineageos.settings.xml",
+      "sha256": "0327f4bfd15b60d512602eef32a70056727edd0fc93a5ab576c3781c6092296e",
+      "size": 736
+    },
+    {
+      "path": "vendor/lumine/config/permissions/org.lineageos.trust.xml",
+      "sha256": "3acb7665fb83f7bdd4be6a3d4f3e4c79aa0ba23909a5d35b8a1fb50219d60d98",
+      "size": 998
+    },
+    {
+      "path": "vendor/nubia/cerro/Android.bp",
+      "sha256": "387d31f4a0ce67d853665a17f8fd89efe4b01c58a3752d92f0b4ab39fd5edeaf",
+      "size": 106268
+    },
+    {
+      "path": "vendor/nubia/sm8650-common/Android.bp",
+      "sha256": "32df07b458feceda574d5ff6908398bc6312543acb9d034928df603494cad3f5",
+      "size": 689358
+    },
+    {
+      "path": "vendor/nubia/sm8650-common/fixes/README.md",
+      "sha256": "9e6fcdcb0e4e84464d27276c2764d0d83f7d1566e0c925e301257a231e598aef",
+      "size": 893
+    },
+    {
+      "path": "vendor/nubia/sm8650-common/fixes/fix-soname.sh",
+      "sha256": "00f626e03ead9c2152e73677a4108abd58f405165cb6d4e6e66c269fd68faed8",
+      "size": 1749
+    },
+    {
+      "path": "vendor/nubia/sm8650-common/proprietary/vendor/etc/init/init_thermal-engine-v2.rc",
+      "sha256": "566f764790fe24496933ffc1650b4bfc139dd62f3d8581e309d96d1f1065d746",
+      "size": 523
+    },
+    {
+      "path": "vendor/nubia/sm8650-common/proprietary/vendor/lib64/rfs/dsp/libQ6MSFR_manager_skel.so.bak",
+      "sha256": "6b8fa4e4d86200c80200aaee39bf88d66ac08e40cdba58bdb95f6a406127d6c8",
+      "size": 25160
+    },
+    {
+      "path": "vendor/nubia/sm8650-common/proprietary/vendor/lib64/rfs/dsp/libbitml_nsp_75na_skel.so.bak",
+      "sha256": "90be36acd86cc1b572d61ed2081977f10cf2e3a04aac403dab401cb414f65de2",
+      "size": 4433424
+    },
+    {
+      "path": "vendor/nubia/sm8650-common/proprietary/vendor/lib64/rfs/dsp/libfastcvdsp_skel.so.bak",
+      "sha256": "cd4989eafbcb000e689b7942a639034335cbf0e7ef9d1b675dad42c4fdc0274a",
+      "size": 668956
+    },
+    {
+      "path": "vendor/nubia/sm8650-common/proprietary/vendor/lib64/rfs/dsp/libscveT2T_skel.so.bak",
+      "sha256": "e0c338c991322895bff786346d8d7ab762ef67394ac3b1763f09a329b3fd685f",
+      "size": 599544
+    },
+    {
+      "path": "vendor/nubia/sm8650-common/proprietary/vendor/lib64/rfs/dsp/libvpp_ais_networks.so.bak",
+      "sha256": "a9db2ffe7566acfa6114b4197f978d6e4b98c82bda6cdbac425abfe44293cdb6",
+      "size": 1209784
+    },
+    {
+      "path": "vendor/nubia/sm8650-common/proprietary/vendor/lib64/rfs/dsp/libvpp_vqa_networks.so.bak",
+      "sha256": "63612e123e67da00358877d20e6ebbcd1265e49e558ca8039c6f8acff68bcbf4",
+      "size": 4302704
+    },
+    {
+      "path": "vendor/nubia/sm8650-common/proprietary/vendor/lib64/vendor.qti.hardware.fm@1.0.so.bak",
+      "sha256": "945efe2b74f3b54e76f242ba505423485e0ff94dd09153d1b6b89f798fa5c322",
+      "size": 168448
+    },
+    {
+      "path": "vendor/nubia/sm8650-common/sm8650-common-vendor.mk",
+      "sha256": "ba3bb9c9fcdccfd1f97d1c8d60ebf21454b0ab49344bf60b43a724cb10b0fba3",
+      "size": 126052
+    },
+    {
+      "path": "vendor/products/AndroidProducts.mk",
+      "sha256": "872e7e3b7448bc69505caf9d6f6dbe443ccbd52c1ccf992688dc54df5add72f1",
+      "size": 264
+    },
+    {
+      "path": "vendor/products/cerro/cerro.mk",
+      "sha256": "adc782bd0655ff4578ba71e8ad589bc3d3bde5d7a4b4cb24d32160d14c84238d",
+      "size": 1252
+    },
+    {
+      "path": "scripts/cleanup_for_backup.sh",
+      "sha256": "8de57d28579c63fe31411ccbdc75bf9b129c000acb7f8497e09fb9173b1f7bf6",
+      "size": 1406
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "61a27c9773a599aea1e3bc08686582f5c9ac17caf25588d8a62d6d94b827b45e",
+      "size": 400
+    },
+    {
+      "path": "docs/cerro-knowledge-base.md",
+      "sha256": "b5b69d7eb47fa31b6350c20242da552b68de9eca36ec2836f53d5a1d444c567c",
+      "size": 4558
+    },
+    {
+      "path": "docs/POST_REINSTALL_BUILD.md",
+      "sha256": "9d52dc06b3f86875a91a19adc2d9e270566707bda0e6f333d0ca866868779d3f",
+      "size": 1586
+    },
+    {
+      "path": "docs/chat-sessions/README.md",
+      "sha256": "773145564b5e95d0b547ff805834c189178f44472fe3f40b917684cb8b07ff59",
+      "size": 350
+    },
+    {
+      "path": "docs/chat-sessions/SESSION_SUMMARY.md",
+      "sha256": "5e9859024d9796af4ea80d05d1e1ba5b500cc79b1ea162dd3efb5e63900f5204",
+      "size": 1491
+    },
+    {
+      "path": "docs/chat-sessions/348e7149-cerro-luminedroid-port.jsonl",
+      "sha256": "21930c662fd678cf3c79a76108b78cb2d8f0e6bf38de5831d5670c911352c264",
+      "size": 750829
+    }
+  ],
+  "delete": [
+    "packages/apps/GameSpace/app/src/main/java/io/chaldeaprjkt/gamespace/gamebar/GameBarSuperSettings.kt"
+  ],
+  "excluded_required_binaries": [
+    "device/nubia/cerro/prebuilts/agc/AGC8.7.250.apk"
+  ],
+  "note": "Some local/generated blobs (e.g. vendor/gms/apk part merges) are intentionally excluded; run vendor/gms/vendorsetup.sh if needed.",
+  "required_binaries": {
+    "device/nubia/cerro/prebuilts/agc/AGC8.7.250.apk": {
+      "sha256": "825380f28d574aaa4722adf6ec653820177e28ad446e860d1fde9f8c39907d80",
+      "size": 243473350
+    }
+  }
+}

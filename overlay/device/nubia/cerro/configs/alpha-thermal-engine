@@ -1,0 +1,12 @@
+#!/vendor/bin/sh
+# Select thermal-engine config from persist.vendor.alpha.power_profile (daily | game | beast).
+# Value is mirrored from persist.sys.alpha.power_profile by init (see init.alpha-power.rc).
+
+CONF=/vendor/etc/thermal-engine-daily.conf
+case "$(getprop persist.vendor.alpha.power_profile)" in
+  beast) CONF=/vendor/etc/thermal-engine-beast.conf ;;
+  game) CONF=/vendor/etc/thermal-engine-game.conf ;;
+  daily|'') CONF=/vendor/etc/thermal-engine-daily.conf ;;
+  *) CONF=/vendor/etc/thermal-engine-daily.conf ;;
+esac
+exec /vendor/bin/thermal-engine-v2 -c "$CONF"

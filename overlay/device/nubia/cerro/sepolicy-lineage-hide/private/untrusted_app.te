@@ -1,0 +1,28 @@
+# Stealth: deny untrusted/isolated/ephemeral/sdk_sandbox from Lineage exposure paths on disk.
+# (lineage_profile_service left as base allow — neverallow would conflict with lineage common.)
+neverallow untrusted_app_all file_contexts_file:file r_file_perms;
+neverallow untrusted_app_all lineage_platform_framework_file:file rx_file_perms;
+neverallow untrusted_app_all lineage_permission_file:file r_file_perms;
+neverallow untrusted_app_all lineage_privapp_pkg_file:dir r_dir_perms;
+neverallow untrusted_app_all lineage_privapp_pkg_file:file r_file_perms;
+neverallow untrusted_app_all lineage_privapp_pkg_file:lnk_file r_file_perms;
+neverallow untrusted_app_all lineage_infinity_config_file:file r_file_perms;
+neverallow untrusted_app_all lineage_infinity_config_file:dir r_dir_perms;
+
+neverallow isolated_app_all lineage_platform_framework_file:file rx_file_perms;
+neverallow isolated_app_all lineage_permission_file:file r_file_perms;
+neverallow isolated_app_all lineage_privapp_pkg_file:dir r_dir_perms;
+neverallow isolated_app_all lineage_privapp_pkg_file:file r_file_perms;
+neverallow isolated_app_all lineage_privapp_pkg_file:lnk_file r_file_perms;
+
+neverallow ephemeral_app lineage_platform_framework_file:file rx_file_perms;
+neverallow ephemeral_app lineage_permission_file:file r_file_perms;
+neverallow ephemeral_app lineage_privapp_pkg_file:dir r_dir_perms;
+neverallow ephemeral_app lineage_privapp_pkg_file:file r_file_perms;
+neverallow ephemeral_app lineage_privapp_pkg_file:lnk_file r_file_perms;
+
+neverallow sdk_sandbox_all lineage_platform_framework_file:file rx_file_perms;
+neverallow sdk_sandbox_all lineage_permission_file:file r_file_perms;
+neverallow sdk_sandbox_all lineage_privapp_pkg_file:dir r_dir_perms;
+neverallow sdk_sandbox_all lineage_privapp_pkg_file:file r_file_perms;
+neverallow sdk_sandbox_all lineage_privapp_pkg_file:lnk_file r_file_perms;

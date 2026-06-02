@@ -1,0 +1,5 @@
+# AlphaDroid Cerro: GameSpace writes persist.sys.* (system_prop); init mirrors to vendor
+# because vendor_thermal-engine must not read system_prop (neverallow).
+on property:persist.sys.alpha.power_profile=*
+    setprop persist.vendor.alpha.power_profile ${persist.sys.alpha.power_profile}
+    restart thermal-engine

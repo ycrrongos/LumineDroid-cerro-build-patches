@@ -1,0 +1,3 @@
+# Trusted domains that still need org.lineageos.platform.jar (Settings / SystemUI stack).
+# Exclude isolated / ephemeral / sdk_sandbox — matches untrusted_app.te neverallows.
+allow { appdomain coredomain -untrusted_app_all -isolated_app_all -ephemeral_app -sdk_sandbox_all } lineage_platform_framework_file:file r_file_perms;

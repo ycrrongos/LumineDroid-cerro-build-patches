@@ -1,0 +1,3 @@
+# Stealth: vendor policy blobs not readable by untrusted apps.
+/(vendor|system/vendor)/etc/selinux/vendor_sepolicy\.cil u:object_r:sepolicy_file:s0
+/(vendor|system/vendor)/etc/selinux/vendor_file_contexts u:object_r:file_contexts_file:s0

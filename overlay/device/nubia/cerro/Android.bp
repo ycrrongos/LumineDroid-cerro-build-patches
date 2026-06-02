@@ -1,0 +1,23 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+soong_namespace {
+}
+
+android_app_import {
+    name: "AGCCamera",
+    apk: "prebuilts/agc/AGC8.7.250.apk",
+    presigned: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+sh_binary {
+    name: "alpha-thermal-engine",
+    src: "configs/alpha-thermal-engine",
+    vendor: true,
+}
